@@ -1,0 +1,79 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background: #141414;
+	color: white;
+	font-family: verdana;
+	font-size: 1.2rem;
+}
+
+header{
+	text-align: center;
+	padding: 20px;
+	border-bottom: 5px solid white;
+}
+
+
+main .galeria{
+	width: 60%;
+	background: #484848;
+	margin: 0 auto;
+	padding: 15px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+}
+
+.galeria .foto{
+	width: 250px;
+	height: 250px;
+	background: tomato;
+	margin: 15px 10px;
+}
+
+/*aqui acomodaremos
+las fotos para que entren
+en su caja*/
+
+main .foto img{
+	width: 100%;
+	filter: grayscale(90%);
+	border: 1px solid #141414;
+}
+
+main .foto img:hover{
+	filter: grayscale(0%);
+	transition: 0.5s;
+}
+
+footer .presentasion{
+	width: 85%;
+	margin: 0 auto;
+}
+
+footer .foto{
+	width: 150px;
+	height: 150px;
+	background: black;
+	border-radius: 100%;
+}
+
+footer .foto img{
+	width: 100%; 
+	border-radius: 100%;
+}
+
+footer .texto{
+	width: 70%;
+	margin: 15px;
+}
+
+footer .presentacion{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}

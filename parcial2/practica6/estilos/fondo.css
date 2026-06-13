@@ -1,0 +1,40 @@
+body{
+	background: url("../img/fondo.png");
+	font-family: verdana;
+}
+
+
+div{
+
+	width: 70%;
+	background: white;
+	margin: 15px auto;
+	padding: 15px;
+	border-radius: 20px;
+	border: 1px solid #505454;
+}
+
+div:hover{
+	background: black;
+	color: white;
+}
+
+
+/*texto de caja inicio
+y pie centrado*/
+
+.inicio,.pie{
+	text-align: center;
+}
+
+/*texto de caja principal
+debe tener texto justificado
+y con mayor interlineado*/
+
+
+.principal p{
+	text-align: justify;
+	line-height: 30px;
+}
+
+
